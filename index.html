@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css" />
+    <meta name="description" content="Simple weather app using Open-Meteo geocoding and forecast APIs" />
+</head>
+<body>
+    <main class="container">
+        <header class="header">
+            <h1>Weather</h1>
+            <p class="subtitle">Search any city — no API key required</p>
+        </header>
+
+        <section class="search">
+            <input id="city-input" placeholder="City name (e.g. London)" aria-label="City name" />
+            <button id="search-btn">Search</button>
+            <div class="controls">
+                <label class="unit-toggle">
+                    <input id="unit-toggle" type="checkbox" />
+                    °F
+                </label>
+            </div>
+        </section>
+
+        <section id="weather-card" class="card hidden" aria-live="polite">
+            <div class="weather-header">
+                <div class="location"><span id="loc-name"></span></div>
+                <div id="weather-icon" class="icon">—</div>
+            </div>
+            <div class="temperature">
+                <span id="temp">--</span>
+                <small id="units">°C</small>
+            </div>
+            <div id="description" class="description">—</div>
+            <ul class="details">
+                <li>Wind: <span id="wind">—</span></li>
+                <li>Direction: <span id="wind-dir">—</span></li>
+                <li>Time: <span id="time">—</span></li>
+            </ul>
+            <div class="coords">Lat/Lon: <span id="coords">—</span></div>
+            <div id="status" class="status"></div>
+        </section>
+
+        <footer class="footer">
+            <small>Data from Open-Meteo — no API key required.</small>
+        </footer>
+    </main>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
